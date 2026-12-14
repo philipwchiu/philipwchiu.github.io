@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philip Chiu, pianist</title>
+<meta name="description" content="Philip Chiu, JUNO Award-winning Canadian pianist. Concerts, recordings, teaching, biography and contact.">
+<meta property="og:title" content="Philip Chiu, pianist">
+<meta property="og:description" content="JUNO Award-winning Canadian pianist. Concerts, recordings, teaching, biography and contact.">
+<meta property="og:image" content="https://philipchiu.ca/img/ethier-stage.jpg">
+<meta property="og:url" content="https://philipchiu.ca/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--wall:#e9dac6;--wall2:#dcc6aa;--ink:#1c2433;--soft:#585c64;--line:#cfbb9f;--acc:#9c4a22;--deep:#1c2433;--cream:#f4ebdf;--gold:#e0a878}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--wall);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:.3em;text-decoration-thickness:1px;text-decoration-skip-ink:auto}
+a:hover{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+h1,h2,.serif{font-family:Newsreader,Georgia,serif}
+h1,h2{font-weight:400;line-height:1;margin:0}
+h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:28px}
+h3{font-size:17px;margin:0 0 6px;font-weight:600}
+p{margin:0 0 14px;max-width:64ch}
+.band{padding-block:clamp(44px,7vw,100px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.credit{font-size:13px;color:var(--soft)}
+
+/* language: each translatable bit exists twice, one per language */
+html[lang=en] [lang=fr],html[lang=fr] [lang=en]{display:none !important}
+
+.tbc{font-size:12.5px;color:#6b4f00;background:#fff3c4;border-radius:4px;padding:1px 7px;white-space:nowrap;font-family:Inter,sans-serif;font-weight:500;letter-spacing:0}
+
+nav{position:sticky;top:0;z-index:3;background:color-mix(in srgb,var(--wall) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav .name{font-family:Newsreader,Georgia,serif;font-size:22px;margin-right:auto;text-decoration:none}
+nav .nr{font-style:italic;color:var(--acc)}
+nav .links{display:flex;gap:20px;flex-wrap:wrap;font-size:15px;align-items:center}
+nav .links a{text-decoration:none;padding:8px 0}
+.lang{font:600 13px Inter,sans-serif;letter-spacing:.06em;background:none;border:1px solid var(--ink);color:var(--ink);border-radius:99px;padding:5px 11px;cursor:pointer}
+.lang:hover{background:var(--ink);color:var(--cream)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(92vh,900px);background:linear-gradient(160deg,var(--wall) 0%,var(--wall2) 100%)}
+.hero figure{margin:0;position:relative;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:45% 18%}
+.hero figcaption{position:absolute;left:14px;bottom:10px;font-size:12.5px;color:#f4ebdf;text-shadow:0 1px 3px #0008}
+.hero .txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(32px,6vw,90px) max(5vw,16px)}
+.hero h1{font-size:clamp(56px,8.6vw,124px);letter-spacing:-.02em}
+.hero h1 .role{display:block;font-style:italic;font-size:.42em;letter-spacing:0;color:var(--acc);margin-top:2px;line-height:1.05}
+.qa{margin-top:26px;max-width:34em}
+.hero h1::after{content:'';display:block;width:100%;height:1px;background:var(--acc);margin-top:30px}
+.hero h1+.qa{margin-top:30px}
+.q{font-family:Inter,sans-serif;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:600;margin:0 0 7px}
+.q::before,.q::after{content:'\25C6';font-size:.62em;vertical-align:.18em;letter-spacing:0}
+.q::before{margin-right:.9em}
+.q::after{margin-left:.9em}
+.hl{font-weight:400;color:var(--acc)}
+.qa .a{font-size:clamp(16px,1.45vw,18.5px);line-height:1.45;margin:0}
+.say{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.45}
+.say li{padding:7px 0;border-top:1px solid var(--line)}
+.say li:first-child{border-top:none;padding-top:0}
+.say small{display:block;font-size:13px;color:var(--soft);margin-top:2px}
+.next b{color:var(--ink);font-weight:500}
+.next a{color:var(--soft)}
+
+/* quotes */
+.quotes{background:var(--deep);color:var(--cream)}
+.quotes .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+blockquote{margin:0}
+blockquote p{font-family:Newsreader,Georgia,serif;font-size:clamp(22px,2.6vw,32px);line-height:1.15;max-width:none;margin-bottom:14px}
+cite{font-style:normal;font-size:14px;color:var(--gold)}
+blockquote.alt p{color:var(--gold)}
+blockquote.alt cite{color:var(--cream);opacity:.75}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,80px);align-items:start}
+.about figure{margin:0}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}
+.about .credit{margin-top:8px}
+.about .bio p:first-child{font-family:Newsreader,Georgia,serif;font-size:clamp(20px,1.9vw,23px);line-height:1.45}
+
+/* wide photo */
+.wide{position:relative;margin:0}
+.wide img{width:100%;height:clamp(220px,36vw,480px);object-fit:cover;object-position:50% 35%}
+.wide figcaption{position:absolute;right:14px;bottom:10px;font-size:12.5px;color:#f4ebdf;text-shadow:0 1px 3px #000a}
+
+/* concerts: repertoire first */
+.dates{background:var(--cream)}
+.dl{list-style:none;margin:0;padding:0}
+.dl li{display:grid;grid-template-columns:minmax(0,1fr) 13em;gap:4px 28px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline}
+.dl li:last-child{border-bottom:1px solid var(--line)}
+.rep{font-family:Newsreader,Georgia,serif;font-size:clamp(20px,2vw,26px);line-height:1.15}
+.rep.tba{color:var(--soft);font-style:italic}
+.who{display:block;margin-top:3px;color:var(--soft);font-size:15.5px}
+.when{font-size:14.5px;text-align:right;color:var(--soft)}
+.when b{display:block;color:var(--acc);font-weight:600;font-size:15px}
+.when .more{display:inline-block;margin-top:3px;font-size:13.5px;color:var(--soft);text-decoration:underline;text-underline-offset:.3em;text-decoration-skip-ink:auto}
+.when .more:hover{color:var(--acc)}
+.when .tbc{display:inline-block;margin-top:6px}
+.rm summary{list-style:none;cursor:pointer;display:inline-block;margin:0 0 1em;color:var(--acc);text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:.3em;text-decoration-thickness:1px}
+.rm summary::-webkit-details-marker{display:none}
+.rm summary::after{content:' +'}
+.rm[open] summary{display:none}
+.mos details{border-top:1px solid var(--line)}
+.mos details:last-child{border-bottom:1px solid var(--line)}
+.mos summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:16px;padding:16px 0;font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:600}
+.mos summary::-webkit-details-marker{display:none}
+.mos summary::after{margin-left:auto;content:'+';width:1em;text-align:center;font-size:20px;line-height:1;font-weight:400;letter-spacing:0}
+.mos details[open] summary::after{content:'\2212'}
+.mos .dl{padding-bottom:4px}
+.mos .dl li:last-child{border-bottom:none}
+.mos .none{margin:0}
+.dl li.intro{display:block;border-top:none;padding:0 0 14px;margin:0;font-family:Newsreader,Georgia,serif;font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:42em}
+
+
+/* listen */
+.albums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.album{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:24px;align-items:start}
+.cover{aspect-ratio:1;display:flex;flex-direction:column;justify-content:space-between;padding:14px;color:#f4ebdf;box-shadow:0 14px 30px -18px #1c2433}
+.cover.pic{display:block;width:100%;height:auto;padding:0;object-fit:cover}
+.cover small{font-size:11.5px;opacity:.85}
+.cover b{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:30px;line-height:1}
+.album h3{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:30px;margin-bottom:6px}
+.album p{color:var(--soft);font-size:15.5px;margin-bottom:12px}
+.album p.rev{font-family:Newsreader,Georgia,serif;font-size:19px;line-height:1.35;color:var(--ink);margin:-2px 0 14px}
+.album p.rev small{display:block;font-family:Inter,sans-serif;font-size:13px;color:var(--soft);margin-top:4px}
+.stars{color:var(--acc);letter-spacing:.08em;margin-right:4px}
+.album p.award{font-family:Inter,sans-serif;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);font-weight:600;margin:0 0 8px}
+.go{display:flex;gap:16px;flex-wrap:wrap;font-size:15px}
+.go a{padding:6px 0}
+.all{margin-top:34px}
+
+/* contact */
+.teach{border-top:1px solid var(--line)}
+.tgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.tpic{margin:0}
+.tpic img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.tpic .credit{margin-top:8px}
+.teach p{max-width:36em;font-size:clamp(16px,1.45vw,18.5px);line-height:1.5}
+.teach .ask{margin-top:18px;font-size:16px}
+.ease{margin:14px 0 22px;max-width:36em}
+.teach p.two{margin:24px 0 0}
+.ease .big{font-family:Newsreader,Georgia,serif;font-size:clamp(22px,2.3vw,28px);line-height:1.2;color:var(--acc);margin:0 0 8px}
+.ease p{margin:0}
+.ways{list-style:none;margin:6px 0 24px;padding:0;max-width:36em;font-family:Newsreader,Georgia,serif;font-size:clamp(18px,1.7vw,21px);line-height:1.35}
+.ways li{padding:10px 0;border-top:1px solid var(--line)}
+.ways li:last-child{border-bottom:1px solid var(--line)}
+.teach .ask a{color:var(--acc)}
+.contact{background:var(--deep);color:var(--cream)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.contact .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.contact p{margin-bottom:6px}
+.contact a{text-decoration-color:var(--gold)}
+.contact a:hover{color:var(--gold)}
+.contact figure{margin:0}
+.contact img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.contact .credit{color:#b9b2a6;margin-top:8px}
+footer{font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+
+@media(max-width:820px){
+ .hero,.quotes .wrap,.about .wrap,.contact .wrap,.albums,.tgrid{grid-template-columns:minmax(0,1fr)}
+ .hero{min-height:0}
+ .hero img{height:auto;aspect-ratio:4/5}
+ .contact .cols{grid-template-columns:minmax(0,1fr)}
+ .album{grid-template-columns:120px minmax(0,1fr)}
+ .dl li{grid-template-columns:minmax(0,1fr)}
+ .when{text-align:left;order:-1}
+ .when b{display:inline;margin-right:8px}
+ nav .wrap{padding:7px 16px;gap:2px 12px}
+ nav .name{font-size:19px}
+ nav .links{width:100%;gap:13px;font-size:14px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+ nav .links::-webkit-scrollbar{display:none}
+ nav .links a{padding:3px 0;white-space:nowrap}
+ nav .lang{padding:2px 8px;font-size:12px;margin-left:auto}
+}
+</style>
+</head>
+<body>
+
+
+<nav><div class="wrap">
+ <a class="name" href="#top">Philip Chiu<span class="nr">, <span lang="en">pianist</span><span lang="fr">pianiste</span></span></a>
+ <div class="links">
+  <a href="#about"><span lang="en">About</span><span lang="fr">À propos</span></a>
+  <a href="#dates">Concerts</a>
+  <a href="#listen"><span lang="en">Listen</span><span lang="fr">Écouter</span></a>
+  <a href="#teaching"><span lang="en">Teaching</span><span lang="fr">Enseignement</span></a>
+  <a href="#contact">Contact</a>
+  <button class="lang" id="lang" type="button"><span lang="en" aria-label="Version française">FR</span><span lang="fr" aria-label="English version">EN</span></button>
+ </div>
+</div></nav>
+
+<header class="hero" id="top">
+ <figure><img src="img/ethier-stage.jpg" alt="Philip Chiu on stage beside a Steinway"><figcaption>Photo: Annie Éthier</figcaption></figure>
+ <div class="txt">
+  <h1>Philip Chiu<span class="role"><span lang="en">pianist</span><span lang="fr">pianiste</span></span></h1>
+  <div class="qa">
+   <h2 class="q"><span lang="en">Who am I?</span><span lang="fr">Qui suis-je ?</span></h2>
+   <p class="a"><span lang="en">A Hong Kong-born, Canadian-raised artist who thrives on <strong class="hl">unrepeatable moments</strong> between performers and audiences.</span><span lang="fr">Un artiste né à Hong Kong et élevé au Canada, qui se nourrit de <strong class="hl">moments impossibles à reproduire</strong> entre les interprètes et le public.</span></p>
+  </div>
+  <div class="qa">
+   <h2 class="q"><span lang="en">What do others say?</span><span lang="fr">Qu’en disent les autres ?</span></h2>
+   <ul class="say">
+    <li><span lang="en">2023 JUNO Award, Classical Album of the Year: Solo, for <i>Fables</i></span><span lang="fr">Prix JUNO 2023, Album classique de l’année (solo), pour <i>Fables</i></span></li>
+    <li><span lang="en">Prix Opus finalist, Concert of the Year (modern and contemporary music), for <i>The Rite of Spring</i> with Janelle Fung</span><span lang="fr">Finaliste aux Prix Opus, Concert de l’année (musiques moderne, contemporaine), pour <i>Le sacre du printemps</i> avec Janelle Fung</span></li>
+    <li><span lang="en">“Chiu’s distinct touch, playful mastery of the instrument and ongoing creativity.” <small>The WholeNote, on <i>Voyages</i></small></span><span lang="fr">« Le toucher singulier de Chiu, sa maîtrise ludique de l’instrument et sa créativité constante. » <small>The WholeNote, à propos de <i>Voyages</i></small></span></li>
+   </ul>
+  </div>
+  <div class="qa">
+   <h2 class="q"><span lang="en">Why should you care?</span><span lang="fr">Pourquoi vous y intéresser ?</span></h2>
+   <p class="a"><span lang="en">You don’t have to. But if you ever do come to one of my concerts, I hope you come away feeling a little more human.</span><span lang="fr">Rien ne vous y oblige. Mais si vous venez un jour à l’un de mes concerts, j’espère que vous en repartirez avec un peu plus d’humanité.</span></p>
+  </div>
+  <div class="qa">
+   <h2 class="q"><span lang="en">Where can I see you next?</span><span lang="fr">Où vous voir prochainement ?</span></h2>
+   <p class="a next" id="next"></p>
+  </div>
+ </div>
+</header>
+
+<section class="band quotes"><div class="wrap">
+ <blockquote class="alt"><p lang="en">“A pianist-painter who transforms each musical idea into a beautiful array of colours.”</p><p lang="fr">« Un pianiste-peintre qui sait transformer chaque idée musicale en une panoplie de couleurs. »</p><cite>La Presse</cite></blockquote>
+ <blockquote><p>“Astonishing interpretive and technical proficiency … and he makes it all seem effortless.”</p><cite>CBC Music</cite></blockquote>
+</div></section>
+
+<section class="band about" id="about"><div class="wrap">
+ <figure><img src="img/perry-piano-tall.jpg" alt="Philip Chiu playing the piano" style="object-position:50% 50%"><figcaption class="credit">Photo: Curtis Perry</figcaption></figure>
+ <div>
+  <h2><span lang="en">About</span><span lang="fr">À propos</span></h2>
+  <div class="bio" lang="en">
+   <p>Winner of the 2023 JUNO Award for Solo Classical Album of the Year, Canadian pianist Philip Chiu values colour, curiosity, and communication. Described by La Presse as “a pianist-painter who transforms each musical idea into a beautiful array of colours,” he makes music vivid and inviting, drawing listeners in.</p>
+   <details class="rm"><summary>Read more</summary>
+   <p>Philip has performed across North America, Europe, and Asia as both a soloist and chamber musician, collaborating with artists such as James Ehnes, Emmanuel Pahud, Bomsori Kim, Johannes Moser, and Jonathan Crow. As a concerto soloist, he has appeared with ensembles including the Edmonton Symphony Orchestra, Symphony Nova Scotia, and the Orchestre symphonique de Québec. A veteran Canadian touring artist, he has toured the country more than fifteen times with the support of Prairie Debut, Debut Atlantic, and Jeunesses Musicales Canada.</p>
+   <p>Equally active offstage, Philip is deeply engaged in musical life as a mentor, juror, educator, and arts ambassador. He has coached extensively at McGill University and the Université de Montréal, served on the faculty of the Conservatoire de musique de Montréal and Dalhousie University, and collaborated with institutions including the Honens International Piano Competition, CBC/Radio-Canada, the Orchestre symphonique de Montréal, the Montreal International Music Competition, Jeunesses Musicales Canada, and CBC Music.</p>
+   </details>
+   <p>Philip is represented by Andrew Kwan Artists Management.</p>
+  </div>
+  <div class="bio" lang="fr">
+   <p>Lauréat du prix JUNO 2023 de l’Album classique de l’année (solo), le pianiste canadien Philip Chiu place la couleur, la curiosité et la communication au cœur de son art. Décrit par La Presse comme « un pianiste-peintre qui sait transformer chaque idée musicale en une panoplie de couleurs », il rend la musique vivante et accueillante, et sait captiver son public.</p>
+   <details class="rm"><summary>Lire la suite</summary>
+   <p>Philip s’est produit en Amérique du Nord, en Europe et en Asie, en soliste comme en musique de chambre, aux côtés d’artistes tels que James Ehnes, Emmanuel Pahud, Bomsori Kim, Johannes Moser et Jonathan Crow. Soliste en concerto, il a joué avec l’Edmonton Symphony Orchestra, Symphony Nova Scotia et l’Orchestre symphonique de Québec, entre autres. Artiste de tournée chevronné, il a sillonné le Canada plus de quinze fois grâce au soutien de Prairie Debut, Debut Atlantic et des Jeunesses Musicales Canada.</p>
+   <p>Tout aussi actif hors scène, Philip s’investit pleinement dans la vie musicale comme mentor, juré, pédagogue et ambassadeur des arts. Il a été très actif comme coach à l’Université McGill et à l’Université de Montréal, a enseigné au Conservatoire de musique de Montréal et à l’Université Dalhousie, et a collaboré avec de nombreuses institutions, dont le Concours international de piano Honens, CBC/Radio-Canada, l’Orchestre symphonique de Montréal, le Concours musical international de Montréal, les Jeunesses Musicales Canada et CBC Music.</p>
+   </details>
+   <p>Philip est représenté par Andrew Kwan Artists Management.</p>
+  </div>
+ </div>
+</div></section>
+
+<figure class="wide"><img src="img/calis-steps.jpg" alt="Philip Chiu seated on stone steps" style="object-position:50% 14%"><figcaption>Photo: Brent Calis</figcaption></figure>
+
+<section class="band dates" id="dates"><div class="wrap">
+ <h2>Concerts</h2>
+ <div class="mos" id="dl"></div>
+</div></section>
+
+
+<section class="band" id="listen"><div class="wrap">
+ <h2><span lang="en">Listen</span><span lang="fr">Écouter</span></h2>
+ <div class="albums">
+  <div class="album">
+   <img class="cover pic" src="img/cover-fables.jpg" alt="Fables album cover" width="800" height="800" loading="lazy">
+   <div><p class="award"><span lang="en">2023 JUNO Award, Classical Album of the Year: Solo</span><span lang="fr">Prix JUNO 2023, Album classique de l’année (solo)</span></p><h3>Fables</h3><p><span lang="en">Ravel’s String Quartet and <i>Mother Goose</i>, transcribed for piano, and the premiere of Barbara Assiginaak’s <i>An Abundance of Insects, Book One</i>.</span><span lang="fr">Le Quatuor à cordes et <i>Ma mère l’Oye</i> de Ravel, transcrits pour piano, et la création d’<i>Une multitude d’insectes, Livre I</i> de Barbara Assiginaak.</span></p>
+    <div class="go"><a href="https://open.spotify.com/album/7tzgmhiT5Bbub0ooeSGALR">Spotify</a><a href="https://music.apple.com/ca/album/1620415560">Apple Music</a><a href="https://atmaclassique.com/produit/fables/">ATMA</a></div></div>
+  </div>
+  <div class="album">
+   <img class="cover pic" src="img/cover-voyages.jpg" alt="Voyages album cover" width="800" height="800" loading="lazy">
+   <div><h3>Voyages</h3><p><span lang="en">Debussy’s <i>Petite suite</i>, <i>Images</i> (Book 1) and <i>Estampes</i>, and the premiere of Alice Ping Yee Ho’s <i>Hong Kong Nostalgia</i>.</span><span lang="fr">La <i>Petite suite</i>, le premier livre des <i>Images</i> et les <i>Estampes</i> de Debussy, et la création de <i>Nostalgie de Hong Kong</i> d’Alice Ping Yee Ho.</span></p>
+    <p class="rev"><span lang="en">“His commission is a judicious one […] it noticeably enriches an album that is also poetic and balanced.” <small><span class="stars" aria-label="4 stars">★★★★</span> Christophe Huss, Le Devoir (translated)</small></span><span lang="fr">« Sa commande est judicieuse […] elle enrichit sensiblement un disque par ailleurs poétique et équilibré. » <small><span class="stars" aria-label="4 étoiles">★★★★</span> Christophe Huss, Le Devoir</small></span></p>
+    <div class="go"><a href="https://open.spotify.com/album/6dr0LQ1naKBn9EPGBbHW6u">Spotify</a><a href="https://music.apple.com/ca/album/voyages/1725184085">Apple Music</a><a href="https://atmaclassique.com/produit/voyages/">ATMA</a></div></div>
+  </div>
+ </div>
+ <p class="all"><span lang="en">All my recordings:</span><span lang="fr">Tous mes enregistrements :</span> <a href="https://open.spotify.com/artist/1HEOTwQZ5k9X4QyckN8Y1N">Spotify</a> · <a href="https://atmaclassique.com/artiste/philip-chiu/">ATMA Classique</a></p>
+</div></section>
+
+<section class="band teach" id="teaching"><div class="wrap tgrid"><div>
+ <h2><span lang="en">Teaching</span><span lang="fr">Enseignement</span></h2>
+ <p><span lang="en">I take on a limited number of private students in Halifax. I’m not looking for prodigies. I’m looking for students who think hard and work hard.</span><span lang="fr">J’accepte à Halifax un nombre limité d’élèves privés. Je ne cherche pas des prodiges. Je cherche des élèves qui réfléchissent beaucoup et travaillent dur.</span></p>
+ <p><span lang="en">My teaching carries forward what my own teachers and mentors gave me, including Susan Steele, Peter Longworth, Jenny Regehr and Marc Durand.</span><span lang="fr">Mon enseignement perpétue ce que m’ont donné mes propres professeurs et mentors, dont Susan Steele, Peter Longworth, Jenny Regehr et Marc Durand.</span></p>
+ <p class="two"><span lang="en">My pedagogy rests on two principles:</span><span lang="fr">Ma pédagogie repose sur deux principes :</span></p>
+ <div class="ease"><p class="big"><span lang="en">Understand the mechanics.</span><span lang="fr">Comprendre la mécanique.</span></p>
+  <p><span lang="en">Know how your body and the instrument work together, so the piano sounds good and feels good to play.</span><span lang="fr">Savoir comment le corps et l’instrument fonctionnent ensemble, pour que le piano sonne bien et soit agréable à jouer.</span></p></div>
+ <div class="ease"><p class="big"><span lang="en">Art for art’s sake.</span><span lang="fr">L’art pour l’art.</span></p>
+  <p><span lang="en">We work for the music, not for the prize.</span><span lang="fr">On travaille pour la musique, pas pour la récompense.</span></p></div>
+ <p><span lang="en">As a specialist in collaborative piano and chamber music, I also invite instrumentalists to come to Halifax and work with me on duo, sonata or concerto repertoire, whether they’re preparing a recital or a competition.</span><span lang="fr">Spécialiste du piano collaboratif et de la musique de chambre, j’invite aussi les instrumentistes à venir à Halifax travailler avec moi un répertoire de duo, de sonate ou de concerto, en vue d’un récital ou d’un concours.</span></p>
+ <p><span lang="en">I have taught and coached at McGill University, the Université de Montréal, the Conservatoire de musique de Montréal, Mount Royal University and Dalhousie University. I regularly mentor pianists and chamber musicians at music festivals and programs, including Toronto Summer Music, and I give masterclasses and serve on competition juries.</span><span lang="fr">J’ai enseigné et encadré des musiciens à l’Université McGill, à l’Université de Montréal, au Conservatoire de musique de Montréal, à l’Université Mount Royal et à l’Université Dalhousie. J’encadre régulièrement des pianistes et des chambristes dans divers festivals et programmes de musique, dont Toronto Summer Music, et je donne des classes de maître et siège à des jurys de concours.</span></p>
+ <p class="ask"><a class="em" data-u="philipwchiu" data-d="gmail.com" href="#contact"><span lang="en">Write to me about lessons, coaching or a masterclass</span><span lang="fr">Écrivez-moi pour des cours, du coaching ou une classe de maître</span></a></p>
+
+ </div>
+ <figure class="tpic"><img src="img/calis-smile.jpg" alt="Philip Chiu smiling, in a grey t-shirt" loading="lazy"><figcaption class="credit">Photo: Brent Calis</figcaption></figure>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+ <div>
+  <h2>Contact</h2>
+  <div class="cols">
+   <div><h3><span lang="en">Management</span><span lang="fr">Gérance</span></h3>
+    <p>Andrew Kwan Artists Management</p>
+    <p><a href="mailto:info@andrewkwanartists.com">info@andrewkwanartists.com</a></p>
+    <p>416 445 4441</p></div>
+   <div><h3><span lang="en">Write to me</span><span lang="fr">M’écrire</span></h3>
+    <p><a class="em" data-u="philipwchiu" data-d="gmail.com" href="#contact"><span lang="en">Email me</span><span lang="fr">Par courriel</span></a></p>
+    <p><a href="https://www.instagram.com/philchiupiano/">Instagram</a> · <a href="https://www.facebook.com/philchiupiano">Facebook</a></p></div>
+  </div>
+ </div>
+ <figure><img src="img/girard-closeup.jpg" alt="Philip Chiu, close portrait"><figcaption class="credit">Photo: Martin Girard</figcaption></figure>
+</div></section>
+
+<footer class="band"><div class="wrap"><span>© Philip Chiu</span><span>Photos: Annie Éthier, Geneviève Caron, Brent Calis, Martin Girard</span></div></footer>
+
+<script>
+{
+/* ===== CONCERTS: edit this list =====
+   One line per concert, in date order. Fields:
+   m: month (1-12), d: day (leave out if not fixed), t: start time, 24h like '19:30' (optional)
+   en / fr: the music, shown big. Leave both '' to show "Program to be announced".
+   who: presenter, partners or hall. city: city.
+   when: ['English text','texte français'] to replace the date shown (for ranges like June 8 to 20).
+   end: {m,d} last day of a multi-day event, so it stays listed until it is over.
+   Past concerts hide themselves. */
+const year=2027;
+const dates=[
+ {m:1,d:10,t:'14:30',en:'Mendelssohn, Concerto for Violin and Piano, with violinist Robert Uchida',fr:'Mendelssohn, Concerto pour violon et piano, avec Robert Uchida, violon',who:'Kingston Symphony, Isabel Bader Centre',city:'Kingston, ON',url:'https://www.queensu.ca/theisabel/whats-on/mendelssohn-mozart'},
+ {m:1,d:15,t:'19:30',en:'Elgar, Piano Quintet, and more, with the Garneau String Quartet',fr:'Elgar, Quintette avec piano, et plus encore, avec le Quatuor Garneau',who:'Rosebud Chamber Music, Rosebud Church',city:'Rosebud, AB',url:'https://www.rosebudchambermusic.com/january-15'},
+ {m:1,d:16,t:'19:30',en:'Elgar, Piano Quintet; Purcell, Fantasias; Field, folk song suite; with the Garneau String Quartet',fr:'Elgar, Quintette avec piano ; Purcell, Fantaisies ; Field, suite de chansons traditionnelles ; avec le Quatuor Garneau',who:'High River Gift of Music Society, High River United Church',city:'High River, AB',url:'https://highrivergiftofmusic.com/garneau-quartetphil-chiu/'},
+ {m:1,d:18,t:'19:30',en:'Elgar, Piano Quintet; Purcell, Fantasias; Field, folk song suite; with the Garneau String Quartet',fr:'Elgar, Quintette avec piano ; Purcell, Fantaisies ; Field, suite de chansons traditionnelles ; avec le Quatuor Garneau',who:'Live at the Winspear, Winspear Centre',city:'Edmonton, AB',url:'https://www.winspearcentre.com/tickets/events/other/2027/british-isle-echoes-featuring-philip-chiu/'},
+ {m:1,d:23,t:'19:30',en:'Ravel and Janáček sonatas, and more, with violinist Kerson Leong',fr:'Sonates de Ravel et de Janáček, et plus encore, avec Kerson Leong, violon',who:'Cecilia Concerts, St. Andrew’s',city:'Halifax, NS',url:'https://www.ceciliaconcerts.ca/concert/kerson-leong-and-philip-chiu/'},
+ {m:3,d:18,t:'19:30',en:'Why Don’t You Come Up & See Me: a tribute to Mae West',fr:'Why Don’t You Come Up & See Me : hommage à Mae West',who:'Autour de la flûte, Salle Joseph-Rouleau',city:'Montréal, QC',url:'https://autourdelaflute.com'},
+ {m:3,d:20,end:{m:3,d:21},when:['Mar 20–21','20 et 21 mars'],en:'Solo recital and masterclass',fr:'Récital solo et classe de maître',who:'Conservatoire de musique de Gatineau',city:'Gatineau, QC'},
+ {m:4,end:{m:4,d:18},when:['Mid-April','Mi-avril'],en:'Artist residency with the Uchida-Crozman-Chiu Trio',fr:'Résidence d’artistes avec le Trio Uchida-Crozman-Chiu',who:'Mount Royal University',city:'Calgary, AB'},
+ {m:4,d:19,t:'19:30',en:'Trio concert with violinist Robert Uchida and cellist Cameron Crozman',fr:'Concert en trio avec Robert Uchida, violon, et Cameron Crozman, violoncelle',who:'Edmonton Recital Society, Winspear Centre',city:'Edmonton, AB',url:'https://www.winspearcentre.com/tickets/events/other/2027/trio-uchida-crozman-chiu/'},
+ {m:5,d:7,en:'Beethoven, Piano Concerto No. 5, “Emperor”',fr:'Beethoven, Concerto pour piano n° 5, « L’Empereur »',who:'Sinfonia Ancaster',city:'Ancaster, ON',url:'https://memorialarts.ca/music/command-performance'},
+ {m:5,d:15,t:'19:30',en:'Rachmaninoff, Piano Concerto No. 2',fr:'Rachmaninov, Concerto pour piano n° 2',who:'Peterborough Symphony Orchestra, Showplace Performance Centre',city:'Peterborough, ON'},
+ {m:5,when:['May','Mai'],en:'ClassicalValley chamber music festival',fr:'Festival de musique de chambre ClassicalValley',city:'Kelowna, BC'},
+ {m:5,d:31,end:{m:6,d:13},when:['May 31 to June 13','Du 31 mai au 13 juin'],en:'Scotia Festival of Music',fr:'Scotia Festival of Music',city:'Halifax, NS',url:'https://www.scotiafestival.com/festival-info'},
+ {m:6,d:8,end:{m:6,d:20},when:['June 8 to 20','Du 8 au 20 juin'],en:'Montreal Chamber Music Festival',fr:'Festival de musique de chambre de Montréal',city:'Montréal, QC',url:'https://festivalmontreal.org'},
+ {m:7,when:['July','Juillet'],en:'Solo recital',fr:'Récital solo',who:'Stratford Summer Music',city:'Stratford, ON'},
+ {m:7,d:26,end:{m:7,d:30},when:['July 26 to 30','Du 26 au 30 juillet'],en:'Concerts and masterclasses',fr:'Concerts et classes de maître',who:'Toronto Summer Music',city:'Toronto, ON',url:'https://torontosummermusic.com/artist/philip-chiu'},
+ {m:8,d:2,end:{m:8,d:5},when:['Aug 2 to 5','Du 2 au 5 août'],en:'Mussorgsky, Pictures at an Exhibition, with Janelle Fung, piano, and more',fr:'Moussorgski, Tableaux d’une exposition, avec Janelle Fung, piano, et plus encore',who:'Festival of the Sound',city:'Parry Sound, ON',url:'https://festivalofthesound.ca'},
+ {m:8,d:20,end:{m:8,d:28},when:['Aug 20 to 28','Du 20 au 28 août'],en:'Solo and chamber music, and Beethoven’s Fifth for four pianists',fr:'Musique solo et de chambre, et la Cinquième de Beethoven pour quatre pianistes',who:'BIGLAKE',city:'Prince Edward County, ON',url:'https://biglakearts.com'}
+];
+/* Optional short text under each month heading: month number: ['English','français'] */
+const intro={
+ 1:['I’m excited to start the year with Mendelssohn’s Concerto for Violin and Piano, alongside Robert Uchida and the Kingston Symphony. Then I head west with the Garneau String Quartet for three Alberta concerts built around Elgar’s Piano Quintet, and come home to Nova Scotia to play Ravel and Janáček sonatas with Kerson Leong for Cecilia Concerts in Halifax.','J’ai hâte de commencer l’année avec le Concerto pour violon et piano de Mendelssohn, aux côtés de Robert Uchida et du Kingston Symphony. Je pars ensuite vers l’Ouest avec le Quatuor Garneau pour trois concerts en Alberta autour du Quintette avec piano d’Elgar, puis je rentre en Nouvelle-Écosse jouer les sonates de Ravel et de Janáček avec Kerson Leong pour Cecilia Concerts, à Halifax.'],
+ 3:['In March I head back to my home-away-from-home-away-from-home, Montréal (where I’ll fill back up on almond croissants), for Autour de la flûte’s tribute to Mae West. Then it’s on to Gatineau for a solo recital and a masterclass at the Conservatoire de musique.','En mars, je retourne à Montréal, mon chez-moi loin de mon chez-moi loin de chez moi (et l’occasion de refaire le plein de croissants aux amandes), pour l’hommage à Mae West d’Autour de la flûte. Puis direction Gatineau pour un récital solo et une classe de maître au Conservatoire de musique.'],
+ 4:['In April I get back together with Robert Uchida and Cameron Crozman as a trio, first for a residency at Mount Royal University in Calgary, then for a concert with the Edmonton Recital Society.','En avril, je retrouve Robert Uchida et Cameron Crozman en trio, d’abord en résidence à l’Université Mount Royal de Calgary, puis en concert pour l’Edmonton Recital Society.'],
+ 5:['May brings two big concertos: Beethoven’s “Emperor” with Sinfonia Ancaster and Rachmaninoff’s Second with the Peterborough Symphony Orchestra. Then festival season starts, with ClassicalValley in Kelowna and the Scotia Festival of Music, back home in Nova Scotia.','Mai réserve deux grands concertos : l’« Empereur » de Beethoven avec Sinfonia Ancaster et le Deuxième de Rachmaninov avec le Peterborough Symphony Orchestra. Puis la saison des festivals commence, avec ClassicalValley à Kelowna et le Scotia Festival of Music, chez moi, en Nouvelle-Écosse.'],
+ 6:['June is split between the Scotia Festival at home in Nova Scotia and the Montreal Chamber Music Festival, June 8 to 20.','Juin se partage entre le Scotia Festival, chez moi en Nouvelle-Écosse, et le Festival de musique de chambre de Montréal, du 8 au 20 juin.'],
+ 7:['In July I play a solo recital at Stratford Summer Music. Then, July 26 to 30, I’m back at Toronto Summer Music, the festival I’ve returned to most regularly. It’s a fixture of Toronto’s summer music scene and a dynamic place for incredible music and learning for young artists. I’ll be giving concerts and masterclasses.','En juillet, je donne un récital solo à Stratford Summer Music. Puis, du 26 au 30 juillet, je retourne à Toronto Summer Music, le festival où je suis revenu le plus régulièrement. C’est un incontournable de l’été musical torontois, un lieu dynamique de musique extraordinaire et d’apprentissage pour les jeunes artistes. J’y donne des concerts et des classes de maître.'],
+ 8:['In August I’m looking forward to playing Mussorgsky’s Pictures at an Exhibition with my duo partner Janelle Fung at the Festival of the Sound in Parry Sound. Then I end the summer at BIGLAKE in Prince Edward County. It’s a very special festival, built out of love and commitment to an area full of artists, countryside, delicious food and welcoming people. I’ll be playing solo and chamber music and, yes, Beethoven’s Fifth for four pianists.','En août, j’ai hâte de retrouver Janelle Fung, avec qui je joue en duo, pour les Tableaux d’une exposition de Moussorgski au Festival of the Sound, à Parry Sound. Je termine l’été à BIGLAKE, dans le comté de Prince Edward. C’est un festival très spécial, né de l’amour et de l’engagement envers une région riche en artistes, en paysages de campagne, en bonne cuisine et en gens accueillants. J’y joue de la musique solo et de chambre, et oui, la Cinquième de Beethoven pour quatre pianistes.']
+};
+const MON={en:['January','February','March','April','May','June','July','August','September','October','November','December'],fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']};
+const M={en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],fr:['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.']};
+const T={en:{tba:'Program to be announced',next:'',all:'All concerts',count:n=>n===1?'1 concert':`${n} concerts`,none:'New dates coming soon.',more:'Details'},fr:{tba:'Programme à venir',next:'',all:'Tous les concerts',count:n=>n===1?'1 concert':`${n} concerts`,none:'Nouvelles dates à venir.',more:'Détails'}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function hhmm(l,t){if(!t)return '';const[h,mi]=t.split(':').map(Number);return l==='fr'?`, ${h} h ${String(mi).padStart(2,'0')}`:`, ${(h%12)||12}:${String(mi).padStart(2,'0')} ${h<12?'am':'pm'}`}
+function when(l,x){if(x.when)return x.when[l==='fr'?1:0];return l==='fr'?`${x.d} ${M.fr[x.m-1]}`:`${M.en[x.m-1]} ${x.d}`}
+function over(x){const e=x.end||x;const last=new Date(year,e.m-1,e.d||new Date(year,e.m,0).getDate(),23,59);return last<new Date()}
+function render(l){
+ const up=dates.filter(x=>!over(x));
+ const box=document.getElementById('dl');
+ const was=[...box.querySelectorAll('details[open]')].map(d=>d.dataset.m);
+ const groups=[];
+ up.forEach(x=>{let g=groups[groups.length-1];if(!g||g.m!==x.m){g={m:x.m,xs:[]};groups.push(g)}g.xs.push(x)});
+ let html='';
+ groups.forEach((g,i)=>{
+  const open=was.length?was.includes(String(g.m)):i===0;
+  html+=`<details data-m="${g.m}"${open?' open':''}><summary><span>${esc(l==='fr'?MON.fr[g.m-1]:MON.en[g.m-1])}</span></summary><ul class="dl">`;
+  if(intro[g.m])html+=`<li class="intro">${esc(intro[g.m][l==='fr'?1:0])}</li>`;
+  g.xs.forEach(x=>{
+   const rep=l==='fr'?x.fr:x.en;
+   html+=`<li><div><span class="rep${rep?'':' tba'}">${esc(rep||T[l].tba)}</span><span class="who">${esc([x.who,x.city].filter(Boolean).join(' · '))}</span></div><div class="when"><b>${esc(when(l,x))}${hhmm(l,x.t)}</b>${x.url?`<a class="more" href="${esc(x.url)}" target="_blank" rel="noopener">${T[l].more}</a>`:''}</div></li>`;
+  });
+  html+=`</ul></details>`;
+ });
+ box.innerHTML=html||`<p class="none">${T[l].none}</p>`;
+ const n=up.find(x=>x.d&&!x.when);
+ document.getElementById('next').innerHTML=n?`<b>${esc((l==='fr'?n.fr:n.en)||n.who)}</b><br>${esc(when(l,n))}, ${esc(n.who)}, ${esc(n.city)}. <a href="#dates">${T[l].all}</a>`:'';
+}
+/* language switch, remembered between visits */
+const root=document.documentElement;
+function setLang(l){root.lang=l;render(l);try{localStorage.setItem('lang',l)}catch(e){}}
+let start='en';
+try{start=localStorage.getItem('lang')||((navigator.language||'').toLowerCase().startsWith('fr')?'fr':'en')}catch(e){}
+setLang(start);
+document.getElementById('lang').addEventListener('click',()=>setLang(root.lang==='fr'?'en':'fr'));
+/* email is assembled here so it never appears whole in the page source */
+document.querySelectorAll('a.em').forEach(a=>{a.href='mailto:'+a.dataset.u+'@'+a.dataset.d});
+}
+</script>
+</body>
+</html>
